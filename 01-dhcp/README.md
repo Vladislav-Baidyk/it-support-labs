@@ -1,5 +1,5 @@
-<img width="474" height="290" alt="зображення" src="https://github.com/user-attachments/assets/0e5212e2-c85a-437b-b605-08e303bee094" /># Lab 1: DHCP troubleshooting
-
+# Lab 1: DHCP troubleshooting
+<img width="474" height="290" alt="зображення" src="https://github.com/user-attachments/assets/0e5212e2-c85a-437b-b605-08e303bee094" />
 ## Topology
 2 PCs, 1 switch, 1 server (Cisco Packet Tracer)
 <img width="479" height="408" alt="зображення" src="https://github.com/user-attachments/assets/6acdb07d-690b-43ea-8654-5ad8b5da472c" />
