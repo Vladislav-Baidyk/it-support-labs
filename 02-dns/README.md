@@ -1,4 +1,6 @@
-<img width="699" height="702" alt="зображення" src="https://github.com/user-attachments/assets/f9866627-01e6-4098-899f-f786205a85ea" /><img width="978" height="801" alt="зображення" src="https://github.com/user-attachments/assets/d8deafe3-b728-416b-8138-5598714d51e2" /># Lab 2: DNS troubleshooting
+# Lab 2: DNS troubleshooting
+
+<img width="699" height="702" alt="зображення" src="https://github.com/user-attachments/assets/f9866627-01e6-4098-899f-f786205a85ea" /><img width="978" height="801" alt="зображення" src="https://github.com/user-attachments/assets/d8deafe3-b728-416b-8138-5598714d51e2" />
 
 ## Topology
 2 PCs, 1 switch, 1 server (Cisco Packet Tracer)
